@@ -1,0 +1,10 @@
+# Dados reais nunca entram no repositório
+dados/
+*.xlsx
+*.xls
+*.csv
+*.json.raw
+
+# Chave da anonimização
+.chave
+.env
